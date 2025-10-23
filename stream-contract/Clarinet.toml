@@ -4,6 +4,10 @@ authors = []
 description = ""
 telemetry = true
 requirements = []
+[contracts.NFT-marketplace]
+path = "contracts/NFT-marketplace.clar"
+depends_on = []
+
 [contracts.content_ownership]
 path = "contracts/content_ownership.clar"
 depends_on = []
