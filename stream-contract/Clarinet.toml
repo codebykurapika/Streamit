@@ -12,6 +12,10 @@ depends_on = []
 path = "contracts/content_ownership.clar"
 depends_on = []
 
+[contracts.dao-governance]
+path = "contracts/dao-governance.clar"
+depends_on = []
+
 [repl]
 costs_version = 2
 parser_version = 2
